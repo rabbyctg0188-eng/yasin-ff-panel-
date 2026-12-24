@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101014">
+  <title>YASIN FF PANEL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">Y</div>
+      <div><div class="brand">YASIN <span>FF PANEL</span></div><small data-i18n="subtitle">গেমিং কম্প্যানিয়ন প্যানেল</small></div>
+      <button class="lang-btn" id="langBtn">EN</button>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">FREE FIRE COMPANION</div>
+      <h1>PLAY SMART.<br><span>TRAIN BETTER.</span></h1>
+      <p data-i18n="heroText">গেমের বাইরে থেকে নিজের সেটিংস ও নেটওয়ার্ক তথ্য গুছিয়ে রাখো।</p>
+      <div class="hero-chip"><i></i> <span data-i18n="safeMode">SAFE COMPANION MODE</span></div>
+    </section>
+
+    <main>
+      <section class="section-heading"><div><small>01 / LOCATION</small><h2 data-i18n="locationTitle">লোকেশন তথ্য</h2></div><span class="section-icon">⌖</span></section>
+      <article class="panel-card">
+        <div class="card-row"><div><b data-i18n="yourLocation">তোমার বর্তমান অবস্থান</b><p id="locationStatus" class="muted" data-i18n="locationHelp">লোকেশন দেখতে অনুমতি দিয়ে বাটনে চাপ দাও।</p></div><span class="live-dot"></span></div>
+        <div class="location-value" id="coordinates">-- , --</div>
+        <button class="primary-btn" id="locationBtn" data-i18n="getLocation">লোকেশন দেখাও</button>
+        <p class="tiny" data-i18n="locationNote">GPS তথ্য শুধু তোমার ডিভাইসে দেখানো হয়; কোনো সার্ভারে পাঠানো হয় না।</p>
+      </article>
+
+      <section class="section-heading"><div><small>02 / AIM PRACTICE</small><h2 data-i18n="headshotTitle">হেডশট ট্রেনিং</h2></div><span class="section-icon">◎</span></section>
+      <article class="panel-card">
+        <div class="card-row"><div><b data-i18n="practiceTitle">Aim practice timer</b><p class="muted" data-i18n="practiceHelp">নিয়মিত অনুশীলনের জন্য টাইমার।</p></div><div class="timer" id="timer">00:00</div></div>
+        <div class="button-row"><button class="primary-btn" id="startTimer" data-i18n="start">শুরু</button><button class="secondary-btn" id="resetTimer" data-i18n="reset">রিসেট</button></div>
+        <p class="tiny" data-i18n="aimNote">এটি অনুশীলনের সহায়ক; গেমে অটো-হেডশট বা aim assist দেয় না।</p>
+      </article>
+
+      <section class="section-heading"><div><small>03 / SETTINGS</small><h2 data-i18n="sensitivityTitle">সেনসিটিভিটি নোট</h2></div><span class="section-icon">☷</span></section>
+      <article class="panel-card">
+        <div class="slider-head"><b data-i18n="general">General</b><strong id="generalValue">150</strong></div>
+        <input type="range" min="0" max="200" value="150" id="generalSlider">
+        <div class="slider-head"><b data-i18n="redDot">Red Dot</b><strong id="redValue">145</strong></div>
+        <input type="range" min="0" max="200" value="145" id="redSlider">
+        <div class="slider-head"><b data-i18n="scope">2x Scope</b><strong id="scopeValue">135</strong></div>
+        <input type="range" min="0" max="200" value="135" id="scopeSlider">
+        <button class="secondary-btn full" id="saveSettings" data-i18n="save">সেটিংস সেভ করো</button>
+        <p class="tiny" data-i18n="sensitivityNote">এগুলো শুধু ব্যক্তিগত নোট/প্রস্তাবিত শুরু করার মান; গেমের সেটিংস নিজে পরিবর্তন করে না।</p>
+      </article>
+
+      <section class="section-heading"><div><small>04 / NETWORK</small><h2 data-i18n="networkTitle">নেটওয়ার্ক স্ট্যাটাস</h2></div><span class="section-icon">⌁</span></section>
+      <article class="panel-card">
+        <div class="network-grid">
+          <div class="metric"><small data-i18n="connection">কানেকশন</small><b id="connection">--</b></div>
+          <div class="metric"><small data-i18n="effectiveType">নেটওয়ার্ক টাইপ</small><b id="networkType">--</b></div>
+        </div>
+        <p class="tiny" data-i18n="pingNote">ব্রাউজার থেকে নির্ভরযোগ্য গেম সার্ভার ping মাপা যায় না। এখানে শুধু ডিভাইসের নেটওয়ার্ক সংযোগ দেখানো হয়।</p>
+      </article>
+      <div class="footer">YASIN FF PANEL <span>•</span> v1.0.0</div>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
